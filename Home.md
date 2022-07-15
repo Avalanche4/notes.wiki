@@ -1,4 +1,5 @@
 **IQaudIO**
+* It has built on Dual phono Connectors
 * Significantly louder than the in built headphone jack
 * Had a slight increase in the bass but still kept mids and highs well defined, even better defined than he in built headphone jack
 
@@ -6,7 +7,9 @@
 
 
 **Phat dac:**
-* To use the Phat DAC requires the raspberryPi to restart, and whilst connected you can't use the RasperryPi's headphone jack as it doesn't show up in the sound settings
-* There are no prominent volume levals to the 
+* To use the Phat DAC requires  the raspberryPi to restart, and whilst connected you can't use the RasperryPi's headphone jack as it doesn't show up in the sound settings. (https://learn.pimoroni.com/article/raspberry-pi-phat-dac-install)
+* There are no prominent changes in  volume levels compared to the RaspberryPi
+* It doesn't have built on dual phono connectors, but you can but attachable ones. (https://shop.pimoroni.com/products/dual-phono-connector-for-phat-dac?variant)
+
 Has a relatively neutral sound signature similar to the RaspberryPis DAC but was less murky. IN comparison with the IQaudIO it had less prominent highs which is to be expected as it doesn't have a v sound signature. 
  
