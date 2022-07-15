@@ -13,7 +13,7 @@
 
 ![image](https://user-images.githubusercontent.com/109281779/179196659-61888e88-2f60-490e-abe7-702e253d19ca.png)
 
-* To use the Phat DAC requires  the raspberryPi to restart, and whilst connected you can't use the RasperryPi's headphone jack as it doesn't show up in the sound settings. (https://learn.pimoroni.com/article/raspberry-pi-phat-dac-install)
+* To use the Phat DAC requires  the raspberryPi to restart, and whilst connected you can't use the RasperryPi's audio output as it doesn't show up in the sound settings. (https://learn.pimoroni.com/article/raspberry-pi-phat-dac-install)
 * There are no prominent changes in  volume levels compared to the RaspberryPi
 * It doesn't have built on dual phono RCA connectors, but you can buy attachable ones. (https://shop.pimoroni.com/products/dual-phono-connector-for-phat-dac?variant)
 
