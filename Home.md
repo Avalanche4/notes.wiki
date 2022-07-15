@@ -6,7 +6,7 @@
 * Significantly louder than the built in audio output
 * Had a slight increase in the bass but still kept mids and highs well defined, even better defined than he in built headphone jack
 
- Overall had a small v sound signature, compared to the standered dac on the RaspberyPi which had a more neutral sound signature (with a little bump in the ass). Furthermore the RaspberryPi was slightly murky in comparison to the IQaudIO.
+ Overall had a small v sound signature, compared to the standered dac on the RaspberyPi which had a more neutral sound signature (with a little bump in the bass). Furthermore the RaspberryPi was slightly murky in comparison to the IQaudIO.
 
 
 **Phat dac:**
