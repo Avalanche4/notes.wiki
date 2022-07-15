@@ -1,4 +1,7 @@
 **IQaudIO**
+
+![image](https://user-images.githubusercontent.com/109281779/179197399-4bd8ef70-6175-4c2d-9135-2f94305bf1f6.png)
+
 * It has built on Dual phono Connectors
 * Significantly louder than the in built headphone jack
 * Had a slight increase in the bass but still kept mids and highs well defined, even better defined than he in built headphone jack
