@@ -6,5 +6,7 @@
 
 
 **Phat dac:**
-
-Has a relativley neutral sound signature similiar to the RaspberryPis DAC but was less murky. IN comparison with the IQaudIO it had less promenent highs 
+* To use the Phat DAC requires the raspberryPi to restart, and whilst connected you can't use the RasperryPi's headphone jack as it doesn't show up in the sound settings
+* There are no prominent volume levals to the 
+Has a relatively neutral sound signature similar to the RaspberryPis DAC but was less murky. IN comparison with the IQaudIO it had less prominent highs which is to be expected as it doesn't have a v sound signature. 
+ 
