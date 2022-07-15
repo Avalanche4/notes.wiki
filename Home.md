@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/109281779/179197399-4bd8ef70-6175-4c2d-9135-2f94305bf1f6.png)
 
 * It has built on Dual phono RCA Connectors
-* Significantly louder than the in built headphone jack
+* Significantly louder than the built in audio output
 * Had a slight increase in the bass but still kept mids and highs well defined, even better defined than he in built headphone jack
 
  Overall had a small v sound signature, compared to the standered dac on the RaspberyPi which had a more neutral sound signature (with a little bump in the ass). Furthermore the RaspberryPi was slightly murky in comparison to the IQaudIO.
