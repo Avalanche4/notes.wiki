@@ -1,4 +1,4 @@
-**IQaudIO**
+**IQaudIO** (Pi-DAC Pro)
 
 ![image](https://user-images.githubusercontent.com/109281779/179197399-4bd8ef70-6175-4c2d-9135-2f94305bf1f6.png)
 
